@@ -85,8 +85,8 @@ ma-fmnn/
 ## How to Run
 
 ```bash
-git clone https://github.com/Harsha2007-lab/ma-fmnn.git
-cd ma-fmnn
+git clone https://github.com/HarshaYalamanchili/Fuzzy-Minmax-Missing-Data.git
+cd Fuzzy-Minmax-Missing-Data
 pip install -r requirements.txt
 
 # Run with the SETTINGS block at the top of src/mafmnn.py (default: Iris)
@@ -135,4 +135,4 @@ P. K. Simpson, "Fuzzy min-max neural networks. I. Classification," *IEEE Transac
 ## Author
 
 **Harsha Vardhan Yalamanchili**, B.Tech CSE, SRM University AP
-[GitHub](https://github.com/Harsha2007-lab) · [LinkedIn](https://www.linkedin.com/in/harsha-yalamanchili31)
+[GitHub](https://github.com/HarshaYalamanchili) · [LinkedIn](https://www.linkedin.com/in/harsha-yalamanchili31)
