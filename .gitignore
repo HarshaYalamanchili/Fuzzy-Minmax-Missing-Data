@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Outputs written by the detailed report (regenerated on every run)
+*_replaced_values.csv
+*_imputed_dataset.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
